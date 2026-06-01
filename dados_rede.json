@@ -1,0 +1,37 @@
+{
+    "Janeiro": {
+        "off_inicio": 864,
+        "chamados": 84,
+        "quedas": 47,
+        "off_fim": 827,
+        "ofensor": "Base Inicial"
+    },
+    "Fevereiro": {
+        "off_inicio": 827,
+        "chamados": 110,
+        "quedas": 151,
+        "off_fim": 868,
+        "ofensor": "Vandalismo"
+    },
+    "Março": {
+        "off_inicio": 868,
+        "chamados": 110,
+        "quedas": 158,
+        "off_fim": 916,
+        "ofensor": "Vandalismo"
+    },
+    "Abril": {
+        "off_inicio": 916,
+        "chamados": 128,
+        "quedas": 151,
+        "off_fim": 939,
+        "ofensor": "Vandalismo"
+    },
+    "Maio": {
+        "off_inicio": 939,
+        "chamados": 109,
+        "quedas": 9,
+        "off_fim": 761,
+        "ofensor": "Vandalismo"
+    }
+}
